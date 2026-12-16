@@ -1,0 +1,23 @@
+doctype html
+html
+    head
+        title= title
+        meta(name="viewport" content="width=device-width, initial-scale=1")
+        link(rel="stylesheet" href="/css/style.css")
+    body
+        h1 Update Custom Object Form
+        a(href="/") Return to the homepage
+        form(method="POST" action="/update-cobj")
+            p
+                label(for="name") Name
+                br
+                input#name(type="text" name="name" required)
+            p
+                label(for="species") Species
+                br
+                input#species(type="text" name="species")
+            p
+                label(for="age") Age
+                br
+                input#age(type="number" name="age" min="0")
+            button(type="submit") Submit
