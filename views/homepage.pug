@@ -1,0 +1,24 @@
+doctype html
+html
+    head
+        title= title
+        meta(name="viewport" content="width=device-width, initial-scale=1")
+        link(rel="stylesheet" href="/css/style.css")
+    body
+        h1 Custom Object Table
+        a(href="/update-cobj") Add to this table
+        table
+            thead
+                tr
+                    th Name
+                    th Species
+                    th Age
+            tbody
+                each record in data
+                    tr
+                        td= record.properties.name
+                        td= record.properties.species
+                        td= record.properties.age
+                else
+                    tr
+                        td(colspan="3") No records yet.
